@@ -104,3 +104,11 @@ Forward, Left, Right, Place_tree_tap_Extract_rubber
 ### Reward:
 20 to place tree_tap and extract rubber, 15 to extract rubber, 50 to reach goal, -1 otherwise
 
+## NovelGridworld-v6
+
+### Description:
+- Go in front of 3 trees and beak them (NovelGridworld-v2).
+- Craft 8 plank and 8 stick (NovelGridworld-v3).
+- Craft 1 tree_tap (NovelGridworld-v4).
+- Place tree_tap and extract rubber (NovelGridworld-v5)
+- Craft 1 pogo_stick (NovelGridworld-v4).
