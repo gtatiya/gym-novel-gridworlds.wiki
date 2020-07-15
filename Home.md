@@ -34,7 +34,7 @@ Type: Discrete(4) <br>
 Forward, Left, Right, Break
 
 ### Reward:
-50 in front of crafting table, -1 otherwise
+10 to break a tree and 50 if 3 trees are broken, -1 otherwise
 
 ## NovelGridworld-v2
 
