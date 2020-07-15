@@ -81,7 +81,7 @@ Type: Box(81) <br>
 Lidar sensor (8 beams x 9 items) + inventory_items_quantity (9 items)
 
 ### Actions:
-Type: Discrete(5) <br>
+Type: Discrete(4) <br>
 Forward, Left, Right, Craft_tree_tap, Craft_pogo_stick
 
 ### Reward:
