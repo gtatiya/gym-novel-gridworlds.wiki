@@ -14,7 +14,7 @@ Type: Box(10) <br>
 Lidar sensor: 5 beams at equally spaced angle (45 degree) in front of agent that looks for crafting table and wall.
 
 ### Actions:
-Type: Discrete(2) <br>
+Type: Discrete(3) <br>
 Forward, Left, Right
 
 ### Reward:
