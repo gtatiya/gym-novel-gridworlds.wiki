@@ -112,3 +112,10 @@ Forward, Left, Right, Place_tree_tap_Extract_rubber
 - Craft 1 tree_tap (NovelGridworld-v4).
 - Place tree_tap and extract rubber (NovelGridworld-v5)
 - Craft 1 pogo_stick (NovelGridworld-v4).
+
+### Observation:
+Type: Box(81) <br>
+Lidar sensor (8 beams x 9 items) + inventory_items_quantity (9 items)
+
+Type: Discrete(9) <br>
+Forward, Left, Right, Break, Place_tree_tap_Extract_rubber, Craft_plank, Craft_stick, Craft_tree_tap, Craft_pogo_stick
