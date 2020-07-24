@@ -40,7 +40,7 @@ Forward, Left, Right, Break
 
 ### Description:
 Initial state: {'crafting_table': 1, 'tree': 5} in the grid world. <br>
-Goal: Go in front of 3 trees and beak them.
+Goal: Go in front of 3 trees and break them.
 
 ### Observation:
 Type: Box(81) <br>
