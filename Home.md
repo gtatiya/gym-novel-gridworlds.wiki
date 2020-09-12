@@ -91,11 +91,11 @@ Forward, Left, Right, Place_tree_tap_Extract_rubber
 ## NovelGridworld-v5
 
 ### Description:
-- Go in front of 3 trees and beak them (NovelGridworld-v2).
-- Craft 8 plank and 8 stick (NovelGridworld-v3).
-- Craft 1 tree_tap (NovelGridworld-v4).
-- Place tree_tap and extract rubber (NovelGridworld-v5)
-- Craft 1 pogo_stick (NovelGridworld-v4).
+- Go in front of 3 trees and beak them (NovelGridworld-v1).
+- Craft 8 plank and 8 stick (NovelGridworld-v2).
+- Craft 1 tree_tap (NovelGridworld-v3).
+- Place tree_tap and extract rubber (NovelGridworld-v4)
+- Craft 1 pogo_stick (NovelGridworld-v3).
 
 ### Observation:
 Type: Box(81) <br>
