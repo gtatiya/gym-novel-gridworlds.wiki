@@ -1,6 +1,6 @@
 Welcome to the gym-novel-gridworlds wiki!
 
-Gym Novel Gridworlds are environments for [OpenAI Gym](https://github.com/openai/gym).
+Gym Novel Gridworlds are [OpenAI Gym](https://github.com/openai/gym) environments for developing and evaluating AI agents that can detect and adapt to unknown sudden novelties in their environments.
 
 # Environments
 
